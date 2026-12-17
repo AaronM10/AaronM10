@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="700" viewBox="0 0 760 700">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:16px;white-space:pre}</style><defs>
+</defs>
+<g><text x="24" y="40" xml:space="preserve"><tspan fill="#3b82f6">$ </tspan><tspan fill="#3b82f6" font-weight="700">git log --journey</tspan></text></g>
+<g><text x="24" y="92" xml:space="preserve"><tspan fill="#60a5fa">  2020       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">Started programming</tspan></text></g>
+<g><text x="24" y="118" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">C# · object-oriented programming basics</tspan></text></g>
+<g><text x="24" y="144" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="170" xml:space="preserve"><tspan fill="#60a5fa">  2021       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">First API</tspan></text></g>
+<g><text x="24" y="196" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">C# · Blazor · .NET</tspan></text></g>
+<g><text x="24" y="222" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="248" xml:space="preserve"><tspan fill="#60a5fa">  2022–2024  </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">Freelancer &amp; Commissioner Platform</tspan></text></g>
+<g><text x="24" y="274" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">A-level project · Python · MySQL · email 2FA</tspan></text></g>
+<g><text x="24" y="300" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="326" xml:space="preserve"><tspan fill="#60a5fa">  2025       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">ClimbingApp</tspan></text></g>
+<g><text x="24" y="352" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">Python · Reflex · AWS S3 · AWS RDS</tspan></text></g>
+<g><text x="24" y="378" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="404" xml:space="preserve"><tspan fill="#60a5fa">  2025       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">Procurement &amp; Lifecycle Management</tspan></text></g>
+<g><text x="24" y="430" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">Team project, real client · Rails · PostgreSQL · RSpec</tspan></text></g>
+<g><text x="24" y="456" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="482" xml:space="preserve"><tspan fill="#60a5fa">  2026       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">Kubernetes &amp; Docker Lab</tspan></text></g>
+<g><text x="24" y="508" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">Kubernetes · Docker · MongoDB · Jenkins</tspan></text></g>
+<g><text x="24" y="534" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="560" xml:space="preserve"><tspan fill="#60a5fa">  2026       </tspan><tspan fill="#3b82f6">●</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">URL Shortener</tspan></text></g>
+<g><text x="24" y="586" xml:space="preserve"><tspan fill="#60a5fa">             │  </tspan><tspan fill="#71809a">Java · Spring Boot · Docker · Kubernetes · Jenkins</tspan></text></g>
+<g><text x="24" y="612" xml:space="preserve"><tspan fill="#60a5fa">             │</tspan></text></g>
+<g><text x="24" y="638" xml:space="preserve"><tspan fill="#60a5fa">  2027       </tspan><tspan fill="#3b82f6">○</tspan><tspan fill="#60a5fa">──  </tspan><tspan fill="#3b82f6" font-weight="700">Graduate</tspan></text></g>
+<g><text x="24" y="664" xml:space="preserve"><tspan fill="#60a5fa">                </tspan><tspan fill="#71809a">BSc Computer Science · University of Sheffield</tspan></text></g>
+</svg>
