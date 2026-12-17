@@ -9,24 +9,34 @@
 
 <br>
 
-## 👨‍💻 About
+<h2 align="center">👨‍💻 About</h2>
 
+<p align="center">
 I've delivered software for a real client: a procurement management system for the University of Sheffield, built with a student team from discovery and user stories through to deployment. My own projects lean towards back-end services and DevOps, and my dissertation looks at diversity-based software test selection, comparing Adaptive Random Testing with random testing.
+</p>
 
 <br>
 
-## 🛠️ Stack
+<h2 align="center">🧭 Journey</h2>
 
-<p>
+<p align="center">
+  <img src="./assets/journey.svg" alt="Journey: 2024 Freelancer &amp; Commissioner Platform (Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
+</p>
+
+<br>
+
+<h2 align="center">🛠️ Stack</h2>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=java,python,ruby,ts,spring,rails,postgres,mysql,mongodb&theme=dark" alt="Languages, frameworks and databases">
 </p>
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,git,github,linux,idea,vscode&theme=dark" alt="DevOps, cloud and tools">
 </p>
 
 <br>
 
-## 📌 Featured work
+<h2 align="center">📌 Featured work</h2>
 
 <table>
   <tr>
@@ -57,7 +67,7 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
-## 📊 Activity
+<h2 align="center">📊 Activity</h2>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=AaronM10&show_icons=true&count_private=true&hide_border=true&bg_color=0b1220&title_color=7dd3fc&text_color=cbd5e1&icon_color=818cf8&hide_title=false" alt="GitHub stats">
@@ -66,7 +76,9 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
-## 🌱 Now
+<h2 align="center">🌱 Now</h2>
 
-- 🔧 Extending the URL shortener with redirects, click tracking and a separate user service
-- 📝 Writing up my dissertation on test selection
+<p align="center">
+  🔧 Extending the URL shortener with redirects, click tracking and a separate user service<br>
+  📝 Writing up my dissertation on test selection
+</p>
