@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="460" viewBox="0 0 930 460">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="929" height="459" rx="10" fill="#161b22" stroke="#30363d"/>
+<path d="M0.5 40 V10.5 A10 10 0 0 1 10.5 0.5 H919.5 A10 10 0 0 1 929.5 10.5 V40 Z" fill="#1c2129"/>
+<line x1="0.5" y1="40" x2="929.5" y2="40" stroke="#30363d"/>
+<text x="465.0" y="25.0" text-anchor="middle" font-size="13" fill="#8b949e">aaron@mojica: ~</text>
+<text x="32" y="76" font-size="16" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">aaron@mojica</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#c9d1d9">cat now.md</tspan></text>
+<text x="32" y="125" font-size="20" xml:space="preserve"><tspan fill="#58a6ff">## </tspan><tspan fill="#e6edf3" font-weight="700">Dissertation</tspan></text>
+<text x="32" y="157" font-size="16" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#c9d1d9">Comparing Adaptive Random Testing (mainly FSCS-ART) with random testing: how much faster</tspan></text>
+<text x="32" y="182" font-size="16" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#c9d1d9">does it find faults, and is it worth the extra cost?</tspan></text>
+<text x="32" y="231" font-size="20" xml:space="preserve"><tspan fill="#58a6ff">## </tspan><tspan fill="#e6edf3" font-weight="700">URL Shortener</tspan></text>
+<text x="32" y="263" font-size="16" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#c9d1d9">Adding redirects so the links work, then click counts, URL validation and a separate user</tspan></text>
+<text x="32" y="288" font-size="16" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#c9d1d9">service.</tspan></text>
+<text x="32" y="337" font-size="20" xml:space="preserve"><tspan fill="#58a6ff">## </tspan><tspan fill="#e6edf3" font-weight="700">Learning</tspan></text>
+<text x="32" y="369" font-size="16" xml:space="preserve"><tspan fill="#8b949e"></tspan><tspan fill="#c9d1d9">Writing better tests with JUnit and getting a CI/CD pipeline running end to end.</tspan></text>
+<text x="32" y="419" font-size="16" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">aaron@mojica</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#c9d1d9">█</tspan></text>
+</svg>

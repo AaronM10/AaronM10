@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="428" viewBox="0 0 930 428">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="929" height="427" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 40 V10.5 A10 10 0 0 1 10.5 0.5 H919.5 A10 10 0 0 1 929.5 10.5 V40 Z" fill="#f6f8fa"/>
+<line x1="0.5" y1="40" x2="929.5" y2="40" stroke="#d0d7de"/>
+<text x="465.0" y="25.0" text-anchor="middle" font-size="13" fill="#57606a">aaron@mojica: ~/about</text>
+<text x="32" y="76" font-size="16" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#1f2328">whoami</tspan></text>
+<text x="32" y="123" font-size="38" xml:space="preserve"><tspan fill="#1f2328" font-weight="700">Aaron Mojica</tspan></text>
+<text x="32" y="187" font-size="16" xml:space="preserve"><tspan fill="#0969da">Software engineer</tspan><tspan fill="#57606a">, final-year Computer Science at the University of Sheffield</tspan></text>
+<text x="32" y="237" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">I write back-end code in Java, Python and Ruby, and deploy it with Docker and Kubernetes.</tspan></text>
+<text x="32" y="262" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">I've been programming since 2020 and have already built software for a real client.</tspan></text>
+<text x="32" y="312" font-size="16" xml:space="preserve"><tspan fill="#0969da">Status</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> .......................................... </tspan><tspan fill="#1f2328">open to graduate and junior roles, 2027</tspan></text>
+<text x="32" y="337" font-size="16" xml:space="preserve"><tspan fill="#0969da">Location</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> .................................................................. </tspan><tspan fill="#1f2328">Sheffield, UK</tspan></text>
+<text x="32" y="387" font-size="16" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#1f2328">█</tspan></text>
+</svg>

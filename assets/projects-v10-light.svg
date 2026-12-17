@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="1440" viewBox="0 0 930 1440">
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="929" height="1439" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<path d="M0.5 40 V10.5 A10 10 0 0 1 10.5 0.5 H919.5 A10 10 0 0 1 929.5 10.5 V40 Z" fill="#f6f8fa"/>
+<line x1="0.5" y1="40" x2="929.5" y2="40" stroke="#d0d7de"/>
+<text x="465.0" y="25.0" text-anchor="middle" font-size="13" fill="#57606a">aaron@mojica: ~/projects</text>
+<text x="32" y="76" font-size="16" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#1f2328">cat *.md</tspan></text>
+<text x="32" y="131" font-size="20" xml:space="preserve"><tspan fill="#0969da">## </tspan><tspan fill="#1f2328" font-weight="700">Procurement &amp; Lifecycle Management</tspan></text>
+<text x="32" y="163" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">A web app that manages the whole procurement process at the University of Sheffield, from</tspan></text>
+<text x="32" y="188" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">a member of staff raising a purchase request to a signed contract with a vendor.</tspan></text>
+<text x="32" y="238" font-size="16" xml:space="preserve"><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ........................................ </tspan><tspan fill="#1f2328">Ruby on Rails, PostgreSQL, RSpec, Capybara</tspan></text>
+<text x="32" y="263" font-size="16" xml:space="preserve"><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> .......................................... </tspan><tspan fill="#1f2328">University team project for a real client</tspan></text>
+<text x="32" y="288" font-size="16" xml:space="preserve"><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> .......................................... </tspan><tspan fill="#1f2328">AaronM10/procurement-lifecycle-management</tspan></text>
+<text x="32" y="338" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Worked with the procurement team on the discovery phase and wrote the user stories</tspan></text>
+<text x="32" y="363" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Tracks each purchase through triage and risk tiering to a vendor contract</tspan></text>
+<text x="32" y="388" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Four user roles with their own dashboards, university login, KPI reports and automatic</tspan></text>
+<text x="32" y="413" font-size="16" xml:space="preserve"><tspan fill="#0969da">  </tspan><tspan fill="#1f2328">emails</tspan></text>
+<text x="32" y="438" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Covered by model, request and browser tests</tspan></text>
+<text x="32" y="493" font-size="20" xml:space="preserve"><tspan fill="#0969da">## </tspan><tspan fill="#1f2328" font-weight="700">URL Shortener</tspan></text>
+<text x="32" y="525" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">A link shortener built as a set of microservices, mainly so I could practise</tspan></text>
+<text x="32" y="550" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">containerising services, running them on Kubernetes and automating builds with Jenkins.</tspan></text>
+<text x="32" y="600" font-size="16" xml:space="preserve"><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ................................. </tspan><tspan fill="#1f2328">Java, Spring Boot, PostgreSQL, Docker, Kubernetes</tspan></text>
+<text x="32" y="625" font-size="16" xml:space="preserve"><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> .......................................................... </tspan><tspan fill="#1f2328">Side project, in progress</tspan></text>
+<text x="32" y="650" font-size="16" xml:space="preserve"><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ............................................................. </tspan><tspan fill="#1f2328">AaronM10/URL_shortener</tspan></text>
+<text x="32" y="700" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Spring Boot API that creates short codes and stores them in PostgreSQL</tspan></text>
+<text x="32" y="725" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Multi-stage Docker build, Kubernetes deployment, Postgres on persistent storage</tspan></text>
+<text x="32" y="750" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Next: redirects, click counting and a working Jenkins pipeline</tspan></text>
+<text x="32" y="805" font-size="20" xml:space="preserve"><tspan fill="#0969da">## </tspan><tspan fill="#1f2328" font-weight="700">Freelancer &amp; Commissioner Platform</tspan></text>
+<text x="32" y="837" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">A desktop marketplace where people order work from freelancers, with rewards and</tspan></text>
+<text x="32" y="862" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">challenges to help new freelancers build up experience.</tspan></text>
+<text x="32" y="912" font-size="16" xml:space="preserve"><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ...................................................... </tspan><tspan fill="#1f2328">Python, CustomTkinter, MySQL</tspan></text>
+<text x="32" y="937" font-size="16" xml:space="preserve"><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ......................................................... </tspan><tspan fill="#1f2328">A-level project, 2022-2024</tspan></text>
+<text x="32" y="962" font-size="16" xml:space="preserve"><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ....................................... </tspan><tspan fill="#1f2328">AaronM10/Freelancer-And-Commissioner-Project</tspan></text>
+<text x="32" y="1012" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">About 2,300 lines across separate modules</tspan></text>
+<text x="32" y="1037" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Two-factor login with codes sent by email</tspan></text>
+<text x="32" y="1062" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Order workflow (request, accept, complete, cancel) and milestones for freelancers</tspan></text>
+<text x="32" y="1117" font-size="20" xml:space="preserve"><tspan fill="#0969da">## </tspan><tspan fill="#1f2328" font-weight="700">Kubernetes &amp; Docker Lab</tspan></text>
+<text x="32" y="1149" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">A sandbox for learning container orchestration: a multi-replica web app and a MongoDB</tspan></text>
+<text x="32" y="1174" font-size="16" xml:space="preserve"><tspan fill="#57606a"></tspan><tspan fill="#1f2328">database, set up entirely with Kubernetes manifests.</tspan></text>
+<text x="32" y="1224" font-size="16" xml:space="preserve"><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ....................................................... </tspan><tspan fill="#1f2328">Kubernetes, Docker, MongoDB</tspan></text>
+<text x="32" y="1249" font-size="16" xml:space="preserve"><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ................................................................... </tspan><tspan fill="#1f2328">Learning project</tspan></text>
+<text x="32" y="1274" font-size="16" xml:space="preserve"><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#d8dee4"> ....................................................... </tspan><tspan fill="#1f2328">AaronM10/Learning_K8s_Docker</tspan></text>
+<text x="32" y="1324" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Where I learned Kubernetes before using it on the URL shortener</tspan></text>
+<text x="32" y="1349" font-size="16" xml:space="preserve"><tspan fill="#0969da">- </tspan><tspan fill="#1f2328">Deployments, Services, ConfigMaps, Secrets and an NGINX Ingress</tspan></text>
+<text x="32" y="1399" font-size="16" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#1f2328">█</tspan></text>
+</svg>
