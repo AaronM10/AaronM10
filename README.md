@@ -26,9 +26,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v8-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-v8-light.svg">
-  <img src="./assets/projects-v8-dark.svg" width="100%" alt="Projects. Procurement &amp; Lifecycle Management: Ruby on Rails, PostgreSQL, RSpec, Capybara; university team project for a real client. URL Shortener: Java, Spring Boot, PostgreSQL, Docker, Kubernetes; side project in progress. Freelancer &amp; Commissioner Platform: Python, CustomTkinter, MySQL; A-level project 2022-2024. Kubernetes &amp; Docker Lab: Kubernetes, Docker, MongoDB; learning project.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-v9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-v9-light.svg">
+  <img src="./assets/projects-v9-dark.svg" width="100%" alt="Projects. Procurement &amp; Lifecycle Management: Ruby on Rails, PostgreSQL, RSpec, Capybara; university team project for a real client. URL Shortener: Java, Spring Boot, PostgreSQL, Docker, Kubernetes; side project in progress. Freelancer &amp; Commissioner Platform: Python, CustomTkinter, MySQL; A-level project 2022-2024. Kubernetes &amp; Docker Lab: Kubernetes, Docker, MongoDB; learning project.">
 </picture>
 </p>
 
