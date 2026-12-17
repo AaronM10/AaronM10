@@ -60,7 +60,7 @@
 <h2 align="center">🛠️ Skills</h2>
 
 <p align="center">
-  <img src="./assets/skills.svg" alt="Skill levels out of 10. Languages: Python 8, SQL 7, C# 6, Java 6. Frameworks: Spring Boot 6, Ruby on Rails 6, Blazor/.NET 5. DevOps and cloud: Docker 6, Kubernetes 5, AWS 5, Jenkins 4. Testing: RSpec 6, JUnit 4. Tools: Git 7.">
+  <img src="./assets/skills-2.svg" alt="Skill levels out of 10. Languages: Python 8, SQL 7, C# 6, Java 6. Frameworks: Spring Boot 6, Ruby on Rails 6, Blazor/.NET 5. DevOps and cloud: Docker 6, Kubernetes 5, AWS 5, Jenkins 4. Testing: RSpec 6, JUnit 4. Tools: Git 7.">
 </p>
 
 <br>
@@ -68,7 +68,7 @@
 <h2 align="center">🧭 Journey</h2>
 
 <p align="center">
-  <img src="./assets/journey-3.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–2024 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
+  <img src="./assets/journey-4.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–2024 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
 </p>
 
 <br>

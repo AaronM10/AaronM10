@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="668" viewBox="0 0 560 668"><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<text x="24" y="34" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3b82f6">LANGUAGES</text>
+<text x="24" y="64" font-size="16" fill="#71809a">Python</text>
+<rect x="210" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="371" y="52" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="394" y="52" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="52" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="64" font-size="15" font-weight="600" fill="#3b82f6">8<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="94" font-size="16" fill="#71809a">SQL</text>
+<rect x="210" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="82" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="371" y="82" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="82" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="82" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="94" font-size="15" font-weight="600" fill="#3b82f6">7<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="124" font-size="16" fill="#71809a">C#</text>
+<rect x="210" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="112" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="112" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="112" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="112" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="112" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="124" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="154" font-size="16" fill="#71809a">Java</text>
+<rect x="210" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="142" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="142" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="142" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="142" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="142" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="154" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="198" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3b82f6">FRAMEWORKS</text>
+<text x="24" y="228" font-size="16" fill="#71809a">Spring Boot</text>
+<rect x="210" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="216" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="216" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="216" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="216" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="216" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="228" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="258" font-size="16" fill="#71809a">Ruby on Rails</text>
+<rect x="210" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="246" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="246" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="246" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="246" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="246" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="258" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="288" font-size="16" fill="#71809a">Blazor / .NET</text>
+<rect x="210" y="276" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="276" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="276" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="276" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="276" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="276" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="348" y="276" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="276" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="276" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="276" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="288" font-size="15" font-weight="600" fill="#3b82f6">5<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="332" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3b82f6">DEVOPS &amp; CLOUD</text>
+<text x="24" y="362" font-size="16" fill="#71809a">Docker</text>
+<rect x="210" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="350" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="350" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="350" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="350" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="350" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="362" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="392" font-size="16" fill="#71809a">Kubernetes</text>
+<rect x="210" y="380" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="380" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="380" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="380" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="380" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="380" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="348" y="380" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="380" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="380" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="380" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="392" font-size="15" font-weight="600" fill="#3b82f6">5<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="422" font-size="16" fill="#71809a">AWS</text>
+<rect x="210" y="410" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="410" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="410" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="410" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="410" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="410" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="348" y="410" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="410" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="410" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="410" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="422" font-size="15" font-weight="600" fill="#3b82f6">5<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="452" font-size="16" fill="#71809a">Jenkins</text>
+<rect x="210" y="440" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="440" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="440" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="440" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="325" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="348" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="440" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="452" font-size="15" font-weight="600" fill="#3b82f6">4<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="496" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3b82f6">TESTING</text>
+<text x="24" y="526" font-size="16" fill="#71809a">RSpec</text>
+<rect x="210" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="514" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="514" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="514" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="514" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="514" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="526" font-size="15" font-weight="600" fill="#3b82f6">6<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="556" font-size="16" fill="#71809a">JUnit</text>
+<rect x="210" y="544" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="544" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="544" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="544" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="325" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="348" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="371" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="544" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="556" font-size="15" font-weight="600" fill="#3b82f6">4<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+<text x="24" y="600" font-size="13" font-weight="700" letter-spacing="1.2" fill="#3b82f6">TOOLS</text>
+<text x="24" y="630" font-size="16" fill="#71809a">Git</text>
+<rect x="210" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="233" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="256" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="279" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="302" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="325" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="348" y="618" width="18" height="12" rx="3" fill="#3b82f6"/>
+<rect x="371" y="618" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="394" y="618" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<rect x="417" y="618" width="18" height="12" rx="3" fill="#94a3b8" fill-opacity="0.25"/>
+<text x="454" y="630" font-size="15" font-weight="600" fill="#3b82f6">7<tspan fill="#71809a" font-weight="400">/10</tspan></text>
+</svg>
