@@ -38,32 +38,48 @@ I've delivered software for a real client: a procurement management system for t
 
 <h2 align="center">📌 Featured work</h2>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/procurement-lifecycle-management"><b>🏛️ Procurement &amp; Lifecycle Management</b></a>
-      <p>Client project for the University of Sheffield procurement team. Covers requests, triage and risk tiering, vendor contracts, KPI reporting and automated emails, with role-based access and university single sign-on.</p>
-      <sub><code>Ruby on Rails</code> <code>PostgreSQL</code> <code>RSpec</code> <code>Capistrano</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/URL_shortener"><b>🔗 URL Shortener</b></a>
-      <p>A Spring Boot service backed by PostgreSQL, containerised with a multi-stage Docker build, deployed on Kubernetes and built through a Jenkins pipeline.</p>
-      <sub><code>Java</code> <code>Spring Boot</code> <code>Docker</code> <code>Kubernetes</code> <code>Jenkins</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/Freelancer-And-Commissioner-Project"><b>🧑‍🎨 Freelancer &amp; Commissioner Platform</b></a>
-      <p>A desktop marketplace connecting freelancers and commissioners, with email-based two-factor authentication, a full order workflow, and milestones and challenges to reward progress.</p>
-      <sub><code>Python</code> <code>CustomTkinter</code> <code>MySQL</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/Learning_K8s_Docker"><b>☸️ Kubernetes &amp; Docker Lab</b></a>
-      <p>An infrastructure sandbox: a multi-replica app with MongoDB, ConfigMaps, Secrets, an NGINX Ingress and a Jenkins pipeline. Groundwork for the URL shortener.</p>
-      <sub><code>Kubernetes</code> <code>Docker</code> <code>Jenkins</code></sub>
-    </td>
-  </tr>
-</table>
+<p align="center"><i>Click a project name to see the code</i></p>
+
+### 🏛️ [Procurement & Lifecycle Management](https://github.com/AaronM10/procurement-lifecycle-management)
+**Team project for a real client: the University of Sheffield procurement team**
+
+- Tracks a purchase from the first request, through triage and risk tiering, to a signed vendor contract
+- Four user roles, each with its own dashboard and permissions, plus university single sign-on
+- KPI reports on turnaround times, automatic emails, and browser-tested features
+
+`Ruby on Rails` &nbsp; `PostgreSQL` &nbsp; `RSpec` &nbsp; `Capybara` &nbsp; `Capistrano`
+
+<br>
+
+### 🔗 [URL Shortener](https://github.com/AaronM10/URL_shortener)
+**A Spring Boot service, containerised and running on Kubernetes**
+
+- REST API that turns long links into short codes, stored in PostgreSQL
+- Multi-stage Docker build, deployed to Kubernetes with the database on its own persistent storage
+- Jenkins pipeline that builds, tests and pushes the image
+
+`Java` &nbsp; `Spring Boot` &nbsp; `PostgreSQL` &nbsp; `Docker` &nbsp; `Kubernetes` &nbsp; `Jenkins`
+
+<br>
+
+### 🧑‍🎨 [Freelancer & Commissioner Platform](https://github.com/AaronM10/Freelancer-And-Commissioner-Project)
+**My A-level project: a marketplace connecting freelancers with people who need work done**
+
+- Two-factor login with codes sent by email, plus password reset
+- Full order workflow: request, accept or decline, complete or cancel
+- Milestones and challenges that reward freelancers for progress
+
+`Python` &nbsp; `CustomTkinter` &nbsp; `MySQL`
+
+<br>
+
+### ☸️ [Kubernetes & Docker Lab](https://github.com/AaronM10/Learning_K8s_Docker)
+**Where I learned Kubernetes before using it in the URL shortener**
+
+- A web app running as three replicas, with MongoDB, ConfigMaps and Secrets
+- NGINX Ingress for routing, and the whole setup runs from one script or Jenkins
+
+`Kubernetes` &nbsp; `Docker` &nbsp; `MongoDB` &nbsp; `Jenkins`
 
 <br>
 
