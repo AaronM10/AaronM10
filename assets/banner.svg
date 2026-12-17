@@ -25,17 +25,17 @@
   <g clip-path="url(#round)">
             
     <!-- Left: identity -->
-    <rect x="72" y="74" width="44" height="4" rx="2" fill="url(#accent)"/>
+    <rect x="72" y="74" width="44" height="4" rx="2" fill="#3b82f6"/>
     <text x="72" y="140" class="sans" font-size="54" font-weight="700" fill="#3b82f6" letter-spacing="-1">Aaron Mojica</text>
     <text x="72" y="182" class="sans" font-size="22" font-weight="500" fill="#71809a">Software Engineer · CS @ University of Sheffield</text>
 
     <g class="sans" font-size="15" font-weight="600">
-      <rect x="72" y="214" width="126" height="34" rx="17" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.6"/>
-      <text x="135" y="236" text-anchor="middle" fill="#0ea5e9">Full-stack</text>
-      <rect x="210" y="214" width="150" height="34" rx="17" fill="#818cf8" fill-opacity="0.10" stroke="#818cf8" stroke-opacity="0.6"/>
-      <text x="285" y="236" text-anchor="middle" fill="#6366f1">Cloud &amp; DevOps</text>
-      <rect x="372" y="214" width="160" height="34" rx="17" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.6"/>
-      <text x="452" y="236" text-anchor="middle" fill="#10b981">Software Testing</text>
+      <rect x="72" y="214" width="126" height="34" rx="17" fill="#3b82f6" fill-opacity="0.10" stroke="#3b82f6" stroke-opacity="0.6"/>
+      <text x="135" y="236" text-anchor="middle" fill="#3b82f6">Full-stack</text>
+      <rect x="210" y="214" width="150" height="34" rx="17" fill="#3b82f6" fill-opacity="0.10" stroke="#3b82f6" stroke-opacity="0.6"/>
+      <text x="285" y="236" text-anchor="middle" fill="#3b82f6">Cloud &amp; DevOps</text>
+      <rect x="372" y="214" width="160" height="34" rx="17" fill="#3b82f6" fill-opacity="0.10" stroke="#3b82f6" stroke-opacity="0.6"/>
+      <text x="452" y="236" text-anchor="middle" fill="#3b82f6">Software Testing</text>
     </g>
 
     <!-- Right: terminal -->
@@ -49,11 +49,11 @@
       <text x="186" y="22" text-anchor="middle" class="mono" font-size="12" fill="#64748b">~/projects</text>
 
       <g class="mono" font-size="14" xml:space="preserve">
-        <text x="20" y="66"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> docker build -t shortener .</tspan></text>
-        <text x="20" y="90" fill="#34d399">  ✓ image built</text>
-        <text x="20" y="118"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> kubectl apply -f k8s/</tspan></text>
-        <text x="20" y="142" fill="#34d399">  ✓ deployment/urlshortener-app</text>
-        <text x="20" y="170"><tspan fill="#38bdf8">$</tspan><tspan fill="#e2e8f0"> bundle exec rspec</tspan></text>
+        <text x="20" y="66"><tspan fill="#3b82f6">$</tspan><tspan fill="#e2e8f0"> docker build -t shortener .</tspan></text>
+        <text x="20" y="90" fill="#71809a">  ✓ image built</text>
+        <text x="20" y="118"><tspan fill="#3b82f6">$</tspan><tspan fill="#e2e8f0"> kubectl apply -f k8s/</tspan></text>
+        <text x="20" y="142" fill="#71809a">  ✓ deployment/urlshortener-app</text>
+        <text x="20" y="170"><tspan fill="#3b82f6">$</tspan><tspan fill="#e2e8f0"> bundle exec rspec</tspan></text>
         <rect x="192" y="158" width="9" height="16" fill="#e2e8f0" opacity="0.85"/>
       </g>
     </g>
