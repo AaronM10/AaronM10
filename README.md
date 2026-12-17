@@ -60,7 +60,7 @@
 <h2 align="center">🛠️ Skills</h2>
 
 <p align="center">
-  <img src="./assets/skills-2.svg" alt="Skill levels out of 10. Languages: Python 8, SQL 7, C# 6, Java 6. Frameworks: Spring Boot 6, Ruby on Rails 6, Blazor/.NET 5. DevOps and cloud: Docker 6, Kubernetes 5, AWS 5, Jenkins 4. Testing: RSpec 6, JUnit 4. Tools: Git 7.">
+  <img width="100%" src="./assets/skills-3.svg" alt="Skill levels out of 10. Languages: Python 8, SQL 7, C# 6, Java 6. Frameworks: Spring Boot 6, Ruby on Rails 6, Blazor/.NET 5. DevOps and cloud: Docker 6, Kubernetes 5, AWS 5, Jenkins 4. Testing: RSpec 6, JUnit 4. Tools: Git 7.">
 </p>
 
 <br>
@@ -75,7 +75,10 @@
 
 <h2 align="center">🌱 Now</h2>
 
-<p align="center">
-  Extending the URL shortener with redirects, click tracking and a separate user service<br>
-  Writing my dissertation: comparing Adaptive Random Testing with random testing
-</p>
+**URL Shortener: turning it into a set of microservices**
+Right now the service can create short codes. Next I'm adding the redirect endpoint (`GET /{code}`) so short links actually take you somewhere, counting clicks on each link, and validating the URLs people submit. After that I'm splitting user accounts into their own service, so links can belong to users, and adding a deploy stage to the Jenkins pipeline so every change goes straight onto Kubernetes.
+
+**Dissertation: does more varied testing find bugs faster?**
+I'm comparing Adaptive Random Testing, in particular Fixed-Size-Candidate-Set ART (FSCS-ART), with plain random testing. ART spreads test inputs out across the input space instead of picking them blindly. I'm measuring how quickly each approach finds faults and whether the extra work of choosing diverse inputs is worth it, and I'm also looking at how search-based test generation fits in.
+
+**Applying for graduate software engineering roles** starting in 2027.
