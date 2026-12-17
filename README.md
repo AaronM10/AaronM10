@@ -2,9 +2,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-v7-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/intro-v7-light.svg">
-  <img src="./assets/intro-v7-dark.svg" width="100%" alt="whoami: Final-year Computer Science student at the University of Sheffield. I write back-end code in Java, Python and Ruby, and deploy it with Docker and Kubernetes. Programming since 2020, and I've already built software for a real client. Status: open to graduate and junior roles, 2027. Location: Sheffield, UK.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-v7b-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/intro-v7b-light.svg">
+  <img src="./assets/intro-v7b-dark.svg" width="100%" alt="whoami: Final-year Computer Science student at the University of Sheffield. I write back-end code in Java, Python and Ruby, and deploy it with Docker and Kubernetes. Programming since 2020, and I've already built software for a real client. Status: open to graduate and junior roles, 2027. Location: Sheffield, UK.">
 </picture>
 </p>
 
