@@ -1,17 +1,21 @@
-# Aaron Mojica
+<img src="./assets/header.svg" alt="Aaron Mojica, Computer Science student at the University of Sheffield" width="100%">
 
-Final-year Computer Science student at the University of Sheffield. I'm looking for a graduate software engineering role.
+I'm a final-year Computer Science student at the University of Sheffield, looking for a graduate software engineering role.
 
-I mostly do back-end work, and I like setting up how things get built and deployed (Docker, Kubernetes, Jenkins). This year I worked in a team building a procurement system for the university's procurement team, which meant gathering requirements from them, writing user stories and then building it.
+Most of what I build is back-end work, plus the setup to run it: Docker, Kubernetes and Jenkins. For my team project I worked with the university's procurement team on a real system they asked for, which taught me a lot about turning what a client says into user stories and then into working code.
 
-For my dissertation I'm comparing Adaptive Random Testing with random testing.
+My dissertation is on software testing. I'm comparing Adaptive Random Testing with plain random testing to see when picking more varied test inputs actually finds bugs faster.
 
-<img src="./assets/journey.svg" alt="Timeline: Freelancer Platform 2024, ClimbingApp 2025, procurement system 2025-26, Kubernetes lab 2026, URL shortener 2026, graduate 2027" width="680">
+<br>
 
-<img src="./assets/stack.svg" alt="Skills. Confident: Python, SQL, Git. Comfortable: Java, Spring Boot, Ruby on Rails, Docker, Kubernetes, RSpec, AWS. Learning: Jenkins, JUnit" width="680">
+<img src="./assets/journey.svg" alt="My journey: Freelancer Platform (2024), ClimbingApp (2025), Procurement System (2025-26), Kubernetes Lab (2026), URL Shortener (2026), graduating (2027)" width="100%">
+
+<br>
+
+<img src="./assets/stack.svg" alt="Tech I've worked with, grouped into Confident, Comfortable and Learning" width="100%">
 
 <details>
-<summary>Where I've used each skill</summary>
+<summary><b>Where I've used each skill</b></summary>
 <br>
 
 **Confident**: used a lot, happy to be tested on it
@@ -41,6 +45,8 @@ For my dissertation I'm comparing Adaptive Random Testing with random testing.
 | JUnit | Starting on tests for the URL shortener |
 
 </details>
+
+<br>
 
 ### Projects
 
