@@ -3,55 +3,52 @@
 </p>
 
 <p align="center">
-  <b>Final-year Computer Science student looking for a graduate software engineering role.</b><br>
-  I build back-end services and deploy them with Docker, Kubernetes and Jenkins,<br>
-  and I've delivered a procurement system for a real client, the University of Sheffield.
+  I'm in my final year of Computer Science at Sheffield and looking for a graduate software engineering job.<br>
+  I mostly work on back-end stuff and like getting it deployed properly with Docker and Kubernetes.
 </p>
 
 <br>
 
 <h2 align="center">📌 Featured work</h2>
 
-<p align="center"><i>Click a project name to see the code</i></p>
-
 ### [Procurement & Lifecycle Management](https://github.com/AaronM10/procurement-lifecycle-management)
-**Team project for a real client: the University of Sheffield procurement team**
+Built in a team for the university's procurement team, who were our client.
 
-- Tracks a purchase from the first request, through triage and risk tiering, to a signed vendor contract
-- Four user roles, each with its own dashboard and permissions, plus university single sign-on
-- KPI reports on turnaround times, automatic emails, and browser-tested features
+- Follows a purchase from the first request through triage and risk tiering to a vendor contract
+- Four user roles with their own dashboards, and login through the university
+- Reports on how long requests take, automatic emails, and browser tests
 
 `Ruby on Rails` &nbsp; `PostgreSQL` &nbsp; `RSpec` &nbsp; `Capybara` &nbsp; `Capistrano`
 
 <br>
 
 ### [URL Shortener](https://github.com/AaronM10/URL_shortener)
-**A Spring Boot service, containerised and running on Kubernetes**
+My current side project. A Spring Boot API running on Kubernetes.
 
-- REST API that turns long links into short codes, stored in PostgreSQL
-- Multi-stage Docker build, deployed to Kubernetes with the database on its own persistent storage
-- Jenkins pipeline that builds, tests and pushes the image
+- Turns long links into short codes and stores them in PostgreSQL
+- Docker image, Kubernetes deployment, and Postgres with persistent storage
+- Jenkins pipeline to build, test and push the image
 
 `Java` &nbsp; `Spring Boot` &nbsp; `PostgreSQL` &nbsp; `Docker` &nbsp; `Kubernetes` &nbsp; `Jenkins`
 
 <br>
 
 ### [Freelancer & Commissioner Platform](https://github.com/AaronM10/Freelancer-And-Commissioner-Project)
-**My A-level project: a marketplace connecting freelancers with people who need work done**
+My A-level project. A desktop app where people can hire freelancers.
 
-- Two-factor login with codes sent by email, plus password reset
-- Full order workflow: request, accept or decline, complete or cancel
-- Milestones and challenges that reward freelancers for progress
+- Login codes sent by email, and password reset
+- Orders can be requested, accepted, declined, completed or cancelled
+- Milestones and challenges to reward freelancers
 
 `Python` &nbsp; `CustomTkinter` &nbsp; `MySQL`
 
 <br>
 
 ### [Kubernetes & Docker Lab](https://github.com/AaronM10/Learning_K8s_Docker)
-**Where I learned Kubernetes before using it in the URL shortener**
+Where I learned Kubernetes before using it in the URL shortener.
 
-- A web app running as three replicas, with MongoDB, ConfigMaps and Secrets
-- NGINX Ingress for routing, and the whole setup runs from one script or Jenkins
+- Three replicas of a web app, MongoDB, ConfigMaps and Secrets
+- NGINX Ingress, and one script (or Jenkins) to set it all up
 
 `Kubernetes` &nbsp; `Docker` &nbsp; `MongoDB` &nbsp; `Jenkins`
 
@@ -75,10 +72,10 @@
 
 <h2 align="center">🌱 Now</h2>
 
-**URL Shortener: turning it into a set of microservices**<br>
-Right now the service can create short codes. Next I'm adding the redirect endpoint (`GET /{code}`) so short links actually take you somewhere, counting clicks on each link, and validating the URLs people submit. After that I'm splitting user accounts into their own service, so links can belong to users, and adding a deploy stage to the Jenkins pipeline so every change goes straight onto Kubernetes.
+**URL shortener**<br>
+At the moment it can only create short codes. I'm adding the redirect so the links actually work, plus click counts and URL validation. After that I want to move users into their own service and get Jenkins deploying to Kubernetes automatically.
 
-**Dissertation: does more varied testing find bugs faster?**<br>
-I'm comparing Adaptive Random Testing, in particular Fixed-Size-Candidate-Set ART (FSCS-ART), with plain random testing. ART spreads test inputs out across the input space instead of picking them blindly. I'm measuring how quickly each approach finds faults and whether the extra work of choosing diverse inputs is worth it, and I'm also looking at how search-based test generation fits in.
+**Dissertation**<br>
+I'm comparing Adaptive Random Testing (mainly FSCS-ART) with random testing, to see how much quicker it finds faults and whether that's worth the extra cost. I'm also looking at search-based test generation.
 
-**Applying for graduate software engineering roles** starting in 2027.
+**Job hunting** for graduate software roles starting in 2027.
