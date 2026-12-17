@@ -14,43 +14,18 @@
 
 <br>
 
-<a href="https://github.com/AaronM10/procurement-lifecycle-management">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-procurement-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/proj-procurement-light.svg">
-  <img src="./assets/proj-procurement-dark.svg" width="100%" alt="Procurement &amp; Lifecycle Management. Stack: Ruby on Rails, PostgreSQL, RSpec, Capybara. University team project for a real client. Worked with the University of Sheffield procurement team on the discovery phase and wrote the user stories. Tracks a purchase from request through triage and risk tiering to a vendor contract. Four user roles, university login, KPI reports and automatic emails. Covered by model, request and browser tests.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg">
+  <img src="./assets/projects-dark.svg" width="100%" alt="Projects. Procurement & Lifecycle Management: Ruby on Rails, PostgreSQL, RSpec, Capybara; university team project for a real client, the University of Sheffield procurement team. URL Shortener: Java, Spring Boot, PostgreSQL, Docker, Kubernetes; side project in progress. Freelancer & Commissioner Platform: Python, CustomTkinter, MySQL; A-level project 2022-2024. Kubernetes & Docker Lab: Kubernetes, Docker, MongoDB; learning project.">
 </picture>
-</a>
 
-<br>
-
-<a href="https://github.com/AaronM10/URL_shortener">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-url-shortener-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/proj-url-shortener-light.svg">
-  <img src="./assets/proj-url-shortener-dark.svg" width="100%" alt="URL Shortener. Stack: Java, Spring Boot, PostgreSQL, Docker, Kubernetes. Side project in progress. A Spring Boot API that creates short codes for links, with a multi-stage Docker build and a Kubernetes deployment. Next: redirects, click counting and a Jenkins pipeline.">
-</picture>
-</a>
-
-<br>
-
-<a href="https://github.com/AaronM10/Freelancer-And-Commissioner-Project">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-freelancer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/proj-freelancer-light.svg">
-  <img src="./assets/proj-freelancer-dark.svg" width="100%" alt="Freelancer &amp; Commissioner Platform. Stack: Python, CustomTkinter, MySQL. A-level project, 2022-2024. A desktop app for hiring freelancers with email two-factor login, an order workflow and milestones.">
-</picture>
-</a>
-
-<br>
-
-<a href="https://github.com/AaronM10/Learning_K8s_Docker">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-k8s-lab-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/proj-k8s-lab-light.svg">
-  <img src="./assets/proj-k8s-lab-dark.svg" width="100%" alt="Kubernetes &amp; Docker Lab. Stack: Kubernetes, Docker, MongoDB. Where I learned Deployments, Services, ConfigMaps, Secrets and an NGINX Ingress before using Kubernetes on the URL shortener.">
-</picture>
-</a>
+<p align="center">
+  <a href="https://github.com/AaronM10/procurement-lifecycle-management">Procurement &amp; Lifecycle Management</a> &nbsp;·&nbsp;
+  <a href="https://github.com/AaronM10/URL_shortener">URL Shortener</a> &nbsp;·&nbsp;
+  <a href="https://github.com/AaronM10/Freelancer-And-Commissioner-Project">Freelancer &amp; Commissioner Platform</a> &nbsp;·&nbsp;
+  <a href="https://github.com/AaronM10/Learning_K8s_Docker">Kubernetes &amp; Docker Lab</a>
+</p>
 
 <br>
 
