@@ -59,9 +59,12 @@ Where I learned Kubernetes before using it on the URL shortener: Deployments, Se
 
 <h2 align="center">🛠️ Skills</h2>
 
-<p align="center">
-  <img width="100%" src="./assets/skills-3.svg" alt="Skill levels out of 10. Languages: Python 8, SQL 7, C# 6, Java 6. Frameworks: Spring Boot 6, Ruby on Rails 6, Blazor/.NET 5. DevOps and cloud: Docker 6, Kubernetes 5, AWS 5, Jenkins 4. Testing: RSpec 6, JUnit 4. Tools: Git 7.">
-</p>
+**Languages:** Python, Java, C#, Ruby, SQL<br>
+**Frameworks:** Spring Boot, Ruby on Rails, Blazor / .NET<br>
+**DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS (S3, RDS)<br>
+**Databases:** PostgreSQL, MySQL, MongoDB<br>
+**Testing:** RSpec, Capybara, JUnit<br>
+**Tools:** Git, GitHub, IntelliJ IDEA, VS Code
 
 <br>
 
