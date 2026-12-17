@@ -20,7 +20,7 @@ I've delivered software for a real client: a procurement management system for t
 <h2 align="center">🧭 Journey</h2>
 
 <p align="center">
-  <img src="./assets/journey.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API; 2022–24 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
+  <img src="./assets/journey.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–24 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
 </p>
 
 <br>
@@ -28,7 +28,7 @@ I've delivered software for a real client: a procurement management system for t
 <h2 align="center">🛠️ Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,ruby,ts,spring,rails,postgres,mysql,mongodb&theme=dark" alt="Languages, frameworks and databases">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,python,ruby,ts,spring,rails,postgres,mysql,mongodb&theme=dark" alt="Languages, frameworks and databases">
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,git,github,linux,idea,vscode&theme=dark" alt="DevOps, cloud and tools">
