@@ -1,72 +1,57 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Aaron Mojica — Software Engineer" width="100%">
-</p>
+## Hi, I'm Aaron
 
-<p align="center">
-  Final-year Computer Science student at the University of Sheffield, looking for graduate software engineering roles.<br>
-  I build full-stack applications and the infrastructure that ships them: containers, Kubernetes and CI/CD.
-</p>
+I'm a final-year Computer Science student at the University of Sheffield, looking for a graduate software engineering role.
 
-<br>
+Most of what I build is back-end work, plus the setup to run it: Docker, Kubernetes and Jenkins. For my team project I worked with the university's procurement team on a real system they asked for, which taught me a lot about turning what a client says into user stories and then into working code.
 
-## About
+My dissertation is on software testing. I'm comparing Adaptive Random Testing with plain random testing to see when picking more varied test inputs actually finds bugs faster.
 
-I've delivered software for a real client: a procurement management system for the University of Sheffield, built with a student team from discovery and user stories through to deployment. My own projects lean towards back-end services and DevOps, and my dissertation looks at diversity-based software test selection, comparing Adaptive Random Testing with random testing.
+---
 
-<br>
+### Skills
 
-## Stack
+**Confident**: used a lot, happy to be tested on it
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,ruby,ts,spring,rails,postgres,mysql,mongodb&theme=dark" alt="Languages, frameworks and databases">
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,git,github,linux,idea,vscode&theme=dark" alt="DevOps, cloud and tools">
-</p>
+| Skill | Where I've used it |
+|---|---|
+| Python | Freelancer platform (desktop app, ~2,300 lines), ClimbingApp (Reflex web app) |
+| SQL (MySQL, PostgreSQL) | Every project below: schema design, queries, joins |
+| Git and GitHub | Every project, including working on shared branches in a team project |
 
-<br>
+**Comfortable**: built real projects with it
 
-## Featured work
+| Skill | Where I've used it |
+|---|---|
+| Java and Spring Boot | URL shortener: REST API, JPA, layered services |
+| Ruby on Rails | Procurement system: models, controllers, mailers, role-based access |
+| Docker | Multi-stage builds for the URL shortener and my Kubernetes lab |
+| Kubernetes | Deployments, StatefulSets, Services, ConfigMaps, Secrets, Ingress |
+| Testing (RSpec, Capybara) | Model, request and browser feature tests on the procurement system |
+| AWS (S3, RDS) | ClimbingApp: video and image storage on S3, MySQL on RDS |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/procurement-lifecycle-management"><b>Procurement &amp; Lifecycle Management</b></a>
-      <p>Client project for the University of Sheffield procurement team. Covers requests, triage and risk tiering, vendor contracts, KPI reporting and automated emails, with role-based access and university single sign-on.</p>
-      <sub><code>Ruby on Rails</code> <code>PostgreSQL</code> <code>RSpec</code> <code>Capistrano</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/URL_shortener"><b>URL Shortener</b></a>
-      <p>A Spring Boot service backed by PostgreSQL, containerised with a multi-stage Docker build, deployed on Kubernetes and built through a Jenkins pipeline.</p>
-      <sub><code>Java</code> <code>Spring Boot</code> <code>Docker</code> <code>Kubernetes</code> <code>Jenkins</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/Freelancer-And-Commissioner-Project"><b>Freelancer &amp; Commissioner Platform</b></a>
-      <p>A desktop marketplace connecting freelancers and commissioners, with email-based two-factor authentication, a full order workflow, and milestones and challenges to reward progress.</p>
-      <sub><code>Python</code> <code>CustomTkinter</code> <code>MySQL</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/AaronM10/Learning_K8s_Docker"><b>Kubernetes &amp; Docker Lab</b></a>
-      <p>An infrastructure sandbox: a multi-replica app with MongoDB, ConfigMaps, Secrets, an NGINX Ingress and a Jenkins pipeline. Groundwork for the URL shortener.</p>
-      <sub><code>Kubernetes</code> <code>Docker</code> <code>Jenkins</code></sub>
-    </td>
-  </tr>
-</table>
+**Learning**: used it, still getting better
 
-<br>
+| Skill | Where I've used it |
+|---|---|
+| Jenkins | Build, test and push pipelines for the URL shortener |
+| JUnit | Starting on tests for the URL shortener |
 
-## Activity
+---
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AaronM10&show_icons=true&count_private=true&hide_border=true&bg_color=0b1220&title_color=7dd3fc&text_color=cbd5e1&icon_color=818cf8&hide_title=false" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AaronM10&layout=compact&hide_border=true&bg_color=0b1220&title_color=7dd3fc&text_color=cbd5e1" alt="Most used languages">
-</p>
+### Projects
 
-<br>
+**[Procurement & Lifecycle Management](https://github.com/AaronM10/procurement-lifecycle-management)**
+Team project for the University of Sheffield procurement team. Staff raise purchase requests, and the procurement team triages them, gives each a risk tier, and turns it into a vendor contract. It also has KPI reports and automatic emails.
+*Rails, PostgreSQL, RSpec*
 
-## Now
+**[URL Shortener](https://github.com/AaronM10/URL_shortener)**
+A Spring Boot service with a Postgres database, running on Kubernetes and built by a Jenkins pipeline. Currently adding redirects and click tracking.
+*Java, Spring Boot, Docker, Kubernetes, Jenkins*
 
-- Extending the URL shortener with redirects, click tracking and a separate user service
-- Writing up my dissertation on test selection
+**[Freelancer & Commissioner Platform](https://github.com/AaronM10/Freelancer-And-Commissioner-Project)**
+A desktop app where people order work from freelancers. It has two-factor login by email, an order system, and milestones and challenges to keep freelancers motivated.
+*Python, CustomTkinter, MySQL*
+
+**[Kubernetes & Docker Lab](https://github.com/AaronM10/Learning_K8s_Docker)**
+Where I learned Kubernetes before using it properly in the URL shortener.
+*Kubernetes, Docker, Jenkins*
