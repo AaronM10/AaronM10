@@ -20,7 +20,7 @@ I've delivered software for a real client: a procurement management system for t
 <h2 align="center">🧭 Journey</h2>
 
 <p align="center">
-  <img src="./assets/journey.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–24 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
+  <img src="./assets/journey-2.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–24 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
 </p>
 
 <br>
