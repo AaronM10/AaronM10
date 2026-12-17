@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="952" viewBox="0 0 680 952">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:16px;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="679" height="951" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="32" y="40" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#24292f">cat overview.txt</tspan></text>
+<text x="32" y="88" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica </tspan><tspan fill="#d0d7de">———————————————————————————————————————————————————</tspan></text>
+<text x="32" y="112" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">OS</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ............................................. </tspan><tspan fill="#24292f">macOS, Linux</tspan></text>
+<text x="32" y="136" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Uptime</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ............................... </tspan><tspan fill="#24292f">programming since 2020</tspan></text>
+<text x="32" y="160" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Host</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ................................ </tspan><tspan fill="#24292f">University of Sheffield</tspan></text>
+<text x="32" y="184" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Kernel</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ..................... </tspan><tspan fill="#24292f">BSc Computer Science, final year</tspan></text>
+<text x="32" y="208" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">IDE</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> .................................. </tspan><tspan fill="#24292f">IntelliJ IDEA, VS Code</tspan></text>
+<text x="32" y="256" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Languages</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ....................... </tspan><tspan fill="#24292f">Python, Java, C#, Ruby, SQL</tspan></text>
+<text x="32" y="280" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Frameworks</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ....................... </tspan><tspan fill="#24292f">Spring Boot, Rails, Blazor</tspan></text>
+<text x="32" y="304" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">DevOps</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ..................... </tspan><tspan fill="#24292f">Docker, Kubernetes, Jenkins, AWS</tspan></text>
+<text x="32" y="328" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Databases</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ........................ </tspan><tspan fill="#24292f">PostgreSQL, MySQL, MongoDB</tspan></text>
+<text x="32" y="352" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Testing</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> .............................. </tspan><tspan fill="#24292f">RSpec, Capybara, JUnit</tspan></text>
+<text x="32" y="400" xml:space="preserve"><tspan fill="#24292f" font-weight="700">— Journey </tspan><tspan fill="#d0d7de">——————————————————————————————————————————————————————</tspan></text>
+<text x="32" y="424" xml:space="preserve"><tspan fill="#0969da">  2020     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">Started programming</tspan></text>
+<text x="32" y="448" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">C# · OOP basics</tspan></text>
+<text x="32" y="472" xml:space="preserve"><tspan fill="#0969da">  2021     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">First API</tspan></text>
+<text x="32" y="496" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">C# · Blazor · .NET</tspan></text>
+<text x="32" y="520" xml:space="preserve"><tspan fill="#0969da">  2022-24  </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">Freelancer Platform</tspan></text>
+<text x="32" y="544" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">A-level · Python · MySQL</tspan></text>
+<text x="32" y="568" xml:space="preserve"><tspan fill="#0969da">  2025     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">ClimbingApp</tspan></text>
+<text x="32" y="592" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">Python · AWS S3 &amp; RDS</tspan></text>
+<text x="32" y="616" xml:space="preserve"><tspan fill="#0969da">  2025     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">Procurement System</tspan></text>
+<text x="32" y="640" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">Rails · real client</tspan></text>
+<text x="32" y="664" xml:space="preserve"><tspan fill="#0969da">  2026     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">K8s &amp; Docker Lab</tspan></text>
+<text x="32" y="688" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">Kubernetes · Docker</tspan></text>
+<text x="32" y="712" xml:space="preserve"><tspan fill="#0969da">  2026     </tspan><tspan fill="#0969da">●</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">URL Shortener</tspan></text>
+<text x="32" y="736" xml:space="preserve"><tspan fill="#d0d7de">           │  </tspan><tspan fill="#57606a">Spring Boot · Kubernetes</tspan></text>
+<text x="32" y="760" xml:space="preserve"><tspan fill="#0969da">  2027     </tspan><tspan fill="#0969da">○</tspan><tspan fill="#d0d7de">─ </tspan><tspan fill="#24292f">Graduate</tspan></text>
+<text x="32" y="784" xml:space="preserve"><tspan fill="#d0d7de">              </tspan><tspan fill="#57606a">BSc CS · Sheffield</tspan></text>
+<text x="32" y="832" xml:space="preserve"><tspan fill="#24292f" font-weight="700">— Contact </tspan><tspan fill="#d0d7de">——————————————————————————————————————————————————————</tspan></text>
+<text x="32" y="856" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">GitHub</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ............................................. </tspan><tspan fill="#24292f">AaronM10</tspan></text>
+<text x="32" y="880" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Location</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ...................................... </tspan><tspan fill="#24292f">Sheffield, UK</tspan></text>
+<text x="32" y="928" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#24292f">█</tspan></text>
+</svg>
