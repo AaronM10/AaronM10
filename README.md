@@ -36,6 +36,36 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
+<h3 align="center">Skill levels</h3>
+
+```text
+LANGUAGES
+  Python         ████████░░  8/10
+  SQL            ███████░░░  7/10
+  C#             ██████░░░░  6/10
+  Java           ██████░░░░  6/10
+
+FRAMEWORKS
+  Spring Boot    ██████░░░░  6/10
+  Ruby on Rails  ██████░░░░  6/10
+  Blazor / .NET  █████░░░░░  5/10
+
+DEVOPS & CLOUD
+  Docker         ██████░░░░  6/10
+  Kubernetes     █████░░░░░  5/10
+  AWS            █████░░░░░  5/10
+  Jenkins        ████░░░░░░  4/10
+
+TESTING
+  RSpec          ██████░░░░  6/10
+  JUnit          ████░░░░░░  4/10
+
+TOOLS
+  Git            ███████░░░  7/10
+```
+
+<br>
+
 <h2 align="center">📌 Featured work</h2>
 
 <p align="center"><i>Click a project name to see the code</i></p>
