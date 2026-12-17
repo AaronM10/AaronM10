@@ -40,7 +40,7 @@ I've delivered software for a real client: a procurement management system for t
 
 <p align="center"><i>Click a project name to see the code</i></p>
 
-### 🏛️ [Procurement & Lifecycle Management](https://github.com/AaronM10/procurement-lifecycle-management)
+### [Procurement & Lifecycle Management](https://github.com/AaronM10/procurement-lifecycle-management)
 **Team project for a real client: the University of Sheffield procurement team**
 
 - Tracks a purchase from the first request, through triage and risk tiering, to a signed vendor contract
@@ -51,7 +51,7 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
-### 🔗 [URL Shortener](https://github.com/AaronM10/URL_shortener)
+### [URL Shortener](https://github.com/AaronM10/URL_shortener)
 **A Spring Boot service, containerised and running on Kubernetes**
 
 - REST API that turns long links into short codes, stored in PostgreSQL
@@ -62,7 +62,7 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
-### 🧑‍🎨 [Freelancer & Commissioner Platform](https://github.com/AaronM10/Freelancer-And-Commissioner-Project)
+### [Freelancer & Commissioner Platform](https://github.com/AaronM10/Freelancer-And-Commissioner-Project)
 **My A-level project: a marketplace connecting freelancers with people who need work done**
 
 - Two-factor login with codes sent by email, plus password reset
@@ -73,7 +73,7 @@ I've delivered software for a real client: a procurement management system for t
 
 <br>
 
-### ☸️ [Kubernetes & Docker Lab](https://github.com/AaronM10/Learning_K8s_Docker)
+### [Kubernetes & Docker Lab](https://github.com/AaronM10/Learning_K8s_Docker)
 **Where I learned Kubernetes before using it in the URL shortener**
 
 - A web app running as three replicas, with MongoDB, ConfigMaps and Secrets
@@ -95,6 +95,6 @@ I've delivered software for a real client: a procurement management system for t
 <h2 align="center">🌱 Now</h2>
 
 <p align="center">
-  🔧 Extending the URL shortener with redirects, click tracking and a separate user service<br>
-  📝 Writing up my dissertation on test selection
+  Extending the URL shortener with redirects, click tracking and a separate user service<br>
+  Writing up my dissertation on test selection
 </p>
