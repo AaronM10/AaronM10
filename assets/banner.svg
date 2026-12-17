@@ -23,22 +23,19 @@
   </defs>
 
   <g clip-path="url(#round)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
-    <rect width="1200" height="320" fill="url(#glow)"/>
-
+            
     <!-- Left: identity -->
     <rect x="72" y="74" width="44" height="4" rx="2" fill="url(#accent)"/>
-    <text x="72" y="140" class="sans" font-size="54" font-weight="700" fill="#f8fafc" letter-spacing="-1">Aaron Mojica</text>
-    <text x="72" y="182" class="sans" font-size="22" font-weight="500" fill="#94a3b8">Software Engineer · CS @ University of Sheffield</text>
+    <text x="72" y="140" class="sans" font-size="54" font-weight="700" fill="#3b82f6" letter-spacing="-1">Aaron Mojica</text>
+    <text x="72" y="182" class="sans" font-size="22" font-weight="500" fill="#71809a">Software Engineer · CS @ University of Sheffield</text>
 
     <g class="sans" font-size="15" font-weight="600">
-      <rect x="72" y="214" width="126" height="34" rx="17" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <text x="135" y="236" text-anchor="middle" fill="#7dd3fc">Full-stack</text>
-      <rect x="210" y="214" width="150" height="34" rx="17" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.45"/>
-      <text x="285" y="236" text-anchor="middle" fill="#a5b4fc">Cloud &amp; DevOps</text>
-      <rect x="372" y="214" width="160" height="34" rx="17" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.45"/>
-      <text x="452" y="236" text-anchor="middle" fill="#6ee7b7">Software Testing</text>
+      <rect x="72" y="214" width="126" height="34" rx="17" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-opacity="0.6"/>
+      <text x="135" y="236" text-anchor="middle" fill="#0ea5e9">Full-stack</text>
+      <rect x="210" y="214" width="150" height="34" rx="17" fill="#818cf8" fill-opacity="0.10" stroke="#818cf8" stroke-opacity="0.6"/>
+      <text x="285" y="236" text-anchor="middle" fill="#6366f1">Cloud &amp; DevOps</text>
+      <rect x="372" y="214" width="160" height="34" rx="17" fill="#34d399" fill-opacity="0.10" stroke="#34d399" stroke-opacity="0.6"/>
+      <text x="452" y="236" text-anchor="middle" fill="#10b981">Software Testing</text>
     </g>
 
     <!-- Right: terminal -->
