@@ -18,7 +18,7 @@
 
 <h3><a href="https://github.com/AaronM10/procurement-lifecycle-management">Procurement &amp; Lifecycle Management</a></h3>
 
-<sub><code>Ruby on Rails</code> <code>PostgreSQL</code> <code>RSpec</code> <code>Capybara</code></sub>
+<code>Ruby on Rails</code>&nbsp; <code>PostgreSQL</code>&nbsp; <code>RSpec</code>&nbsp; <code>Capybara</code>
 
 *University team project for a real client: the University of Sheffield procurement team.*
 
@@ -31,7 +31,7 @@
 
 <h3><a href="https://github.com/AaronM10/URL_shortener">URL Shortener</a></h3>
 
-<sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code> <code>Kubernetes</code></sub>
+<code>Java</code>&nbsp; <code>Spring Boot</code>&nbsp; <code>PostgreSQL</code>&nbsp; <code>Docker</code>&nbsp; <code>Kubernetes</code>
 
 *My current side project: a Spring Boot API that I deploy to Kubernetes myself.*
 
@@ -43,7 +43,7 @@
 
 <h3><a href="https://github.com/AaronM10/Freelancer-And-Commissioner-Project">Freelancer &amp; Commissioner Platform</a></h3>
 
-<sub><code>Python</code> <code>CustomTkinter</code> <code>MySQL</code></sub>
+<code>Python</code>&nbsp; <code>CustomTkinter</code>&nbsp; <code>MySQL</code>
 
 *My A-level project (2022–2024): a desktop app for hiring freelancers, about 2,300 lines across separate modules.*
 
@@ -55,7 +55,7 @@
 
 <h3><a href="https://github.com/AaronM10/Learning_K8s_Docker">Kubernetes &amp; Docker Lab</a></h3>
 
-<sub><code>Kubernetes</code> <code>Docker</code> <code>MongoDB</code></sub>
+<code>Kubernetes</code>&nbsp; <code>Docker</code>&nbsp; <code>MongoDB</code>
 
 *Where I learned Kubernetes before using it on the URL shortener.*
 
