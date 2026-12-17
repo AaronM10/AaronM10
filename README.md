@@ -75,10 +75,10 @@
 
 <h2 align="center">🌱 Now</h2>
 
-**URL Shortener: turning it into a set of microservices**
+**URL Shortener: turning it into a set of microservices**<br>
 Right now the service can create short codes. Next I'm adding the redirect endpoint (`GET /{code}`) so short links actually take you somewhere, counting clicks on each link, and validating the URLs people submit. After that I'm splitting user accounts into their own service, so links can belong to users, and adding a deploy stage to the Jenkins pipeline so every change goes straight onto Kubernetes.
 
-**Dissertation: does more varied testing find bugs faster?**
+**Dissertation: does more varied testing find bugs faster?**<br>
 I'm comparing Adaptive Random Testing, in particular Fixed-Size-Candidate-Set ART (FSCS-ART), with plain random testing. ART spreads test inputs out across the input space instead of picking them blindly. I'm measuring how quickly each approach finds faults and whether the extra work of choosing diverse inputs is worth it, and I'm also looking at how search-based test generation fits in.
 
 **Applying for graduate software engineering roles** starting in 2027.
