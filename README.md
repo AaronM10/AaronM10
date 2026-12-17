@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark-3.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light-3.svg">
-  <img src="./assets/about-dark-3.svg" width="100%" alt="aaron@mojica. OS: macOS, Linux. Uptime: programming since 2020. Host: University of Sheffield. Kernel: BSc Computer Science, final year. IDE: IntelliJ IDEA, VS Code. Languages: Python, Java, C#, Ruby, SQL. Frameworks: Spring Boot, Rails, Blazor. DevOps: Docker, Kubernetes, Jenkins, AWS. Testing: RSpec, Capybara, JUnit. Now: dissertation on Adaptive Random Testing, building a URL shortener on Kubernetes, looking for graduate software roles in 2027. Contact: GitHub AaronM10, Sheffield, UK.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark-4.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light-4.svg">
+  <img src="./assets/about-dark-4.svg" width="100%" alt="aaron@mojica. Journey: 2020 started programming (C#); 2021 first API (C#, Blazor, .NET); 2022-24 Freelancer Platform (A-level, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement System (Rails, real client); 2026 K8s and Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes); 2027 graduate. OS: macOS, Linux. Uptime: programming since 2020. Host: University of Sheffield. Kernel: BSc Computer Science, final year. IDE: IntelliJ IDEA, VS Code. Languages: Python, Java, C#, Ruby, SQL. Frameworks: Spring Boot, Rails, Blazor. DevOps: Docker, Kubernetes, Jenkins, AWS. Testing: RSpec, Capybara, JUnit. Now: dissertation on Adaptive Random Testing, building a URL shortener on Kubernetes, looking for graduate software roles in 2027. Contact: GitHub AaronM10, Sheffield, UK.">
 </picture>
 
 <p align="center">
@@ -95,14 +95,6 @@
   </tr>
 </table>
 </div>
-
-<br>
-
-<h2 align="center">How I got here</h2>
-
-<p align="center">
-  <img src="./assets/journey-4.svg" alt="Journey: 2020 started programming (C#, OOP basics); 2021 first API (C#, Blazor, .NET); 2022–2024 Freelancer &amp; Commissioner Platform (A-level project, Python, MySQL); 2025 ClimbingApp (Python, AWS); 2025 Procurement &amp; Lifecycle Management (Rails, real client); 2026 Kubernetes &amp; Docker Lab; 2026 URL Shortener (Spring Boot, Kubernetes, Jenkins); 2027 graduate, BSc Computer Science">
-</p>
 
 <br>
 
