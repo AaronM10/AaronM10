@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1007" height="256" viewBox="0 0 1007 256">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:16px;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="1006" height="255" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="32" y="40" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#24292f">cat projects/k8s-lab.md</tspan></text>
+<text x="32" y="88" xml:space="preserve"><tspan fill="#24292f" font-weight="700">— Kubernetes &amp; Docker Lab </tspan><tspan fill="#d0d7de">————————————————————————————————————————————————————————————————————————</tspan></text>
+<text x="32" y="112" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ............................................................. </tspan><tspan fill="#24292f">Kubernetes, Docker, MongoDB</tspan></text>
+<text x="32" y="136" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ......................................................................... </tspan><tspan fill="#24292f">Learning project</tspan></text>
+<text x="32" y="160" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> .................................................. </tspan><tspan fill="#24292f">github.com/AaronM10/Learning_K8s_Docker</tspan></text>
+<text x="32" y="208" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Where I learned Kubernetes before using it on the URL shortener</tspan></text>
+<text x="32" y="232" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Deployments, Services, ConfigMaps, Secrets and an NGINX Ingress</tspan></text>
+</svg>

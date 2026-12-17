@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1007" height="328" viewBox="0 0 1007 328">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:16px;white-space:pre}</style>
+<rect x="0.5" y="0.5" width="1006" height="327" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="32" y="40" xml:space="preserve"><tspan fill="#0969da" font-weight="700">aaron@mojica</tspan><tspan fill="#57606a">:</tspan><tspan fill="#0969da">~</tspan><tspan fill="#57606a">$ </tspan><tspan fill="#24292f">cat projects/procurement.md</tspan></text>
+<text x="32" y="88" xml:space="preserve"><tspan fill="#24292f" font-weight="700">— Procurement &amp; Lifecycle Management </tspan><tspan fill="#d0d7de">—————————————————————————————————————————————————————————————</tspan></text>
+<text x="32" y="112" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Stack</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> .............................................. </tspan><tspan fill="#24292f">Ruby on Rails, PostgreSQL, RSpec, Capybara</tspan></text>
+<text x="32" y="136" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Type</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ..................................................... </tspan><tspan fill="#24292f">University team project, real client</tspan></text>
+<text x="32" y="160" xml:space="preserve"><tspan fill="#afb8c1">. </tspan><tspan fill="#0969da">Repo</tspan><tspan fill="#57606a">:</tspan><tspan fill="#afb8c1"> ..................................... </tspan><tspan fill="#24292f">github.com/AaronM10/procurement-lifecycle-management</tspan></text>
+<text x="32" y="208" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Worked with the University of Sheffield procurement team on the discovery phase and wrote the</tspan></text>
+<text x="32" y="232" xml:space="preserve"><tspan fill="#0969da">  </tspan><tspan fill="#24292f">user stories</tspan></text>
+<text x="32" y="256" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Tracks a purchase from the first request through triage and risk tiering to a vendor contract</tspan></text>
+<text x="32" y="280" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Four user roles with their own dashboards, university login, KPI reports and automatic emails</tspan></text>
+<text x="32" y="304" xml:space="preserve"><tspan fill="#0969da">→ </tspan><tspan fill="#24292f">Covered by model, request and browser tests</tspan></text>
+</svg>
