@@ -1,4 +1,4 @@
-## Hi, I'm Aaron
+<img src="./assets/header.svg" alt="Aaron Mojica, Computer Science student at the University of Sheffield" width="100%">
 
 I'm a final-year Computer Science student at the University of Sheffield, looking for a graduate software engineering role.
 
@@ -6,9 +6,17 @@ Most of what I build is back-end work, plus the setup to run it: Docker, Kuberne
 
 My dissertation is on software testing. I'm comparing Adaptive Random Testing with plain random testing to see when picking more varied test inputs actually finds bugs faster.
 
----
+<br>
 
-### Skills
+<img src="./assets/journey.svg" alt="My journey: Freelancer Platform (2024), ClimbingApp (2025), Procurement System (2025-26), Kubernetes Lab (2026), URL Shortener (2026), graduating (2027)" width="100%">
+
+<br>
+
+<img src="./assets/stack.svg" alt="Tech I've worked with, grouped into Confident, Comfortable and Learning" width="100%">
+
+<details>
+<summary><b>Where I've used each skill</b></summary>
+<br>
 
 **Confident**: used a lot, happy to be tested on it
 
@@ -36,7 +44,9 @@ My dissertation is on software testing. I'm comparing Adaptive Random Testing wi
 | Jenkins | Build, test and push pipelines for the URL shortener |
 | JUnit | Starting on tests for the URL shortener |
 
----
+</details>
+
+<br>
 
 ### Projects
 
