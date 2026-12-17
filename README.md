@@ -59,12 +59,34 @@ Where I learned Kubernetes before using it on the URL shortener: Deployments, Se
 
 <h2 align="center">🛠️ Skills</h2>
 
-**Languages:** Python, Java, C#, Ruby, SQL<br>
-**Frameworks:** Spring Boot, Ruby on Rails, Blazor / .NET<br>
-**DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS (S3, RDS)<br>
-**Databases:** PostgreSQL, MySQL, MongoDB<br>
-**Testing:** RSpec, Capybara, JUnit<br>
-**Tools:** Git, GitHub, IntelliJ IDEA, VS Code
+<div align="center">
+<table>
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><code>Python</code> &nbsp;<code>Java</code> &nbsp;<code>C#</code> &nbsp;<code>Ruby</code> &nbsp;<code>SQL</code></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frameworks</b></td>
+    <td><code>Spring Boot</code> &nbsp;<code>Ruby on Rails</code> &nbsp;<code>Blazor / .NET</code></td>
+  </tr>
+  <tr>
+    <td align="right"><b>DevOps &amp; Cloud</b></td>
+    <td><code>Docker</code> &nbsp;<code>Kubernetes</code> &nbsp;<code>Jenkins</code> &nbsp;<code>AWS S3</code> &nbsp;<code>AWS RDS</code></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Databases</b></td>
+    <td><code>PostgreSQL</code> &nbsp;<code>MySQL</code> &nbsp;<code>MongoDB</code></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Testing</b></td>
+    <td><code>RSpec</code> &nbsp;<code>Capybara</code> &nbsp;<code>JUnit</code></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><code>Git</code> &nbsp;<code>GitHub</code> &nbsp;<code>IntelliJ IDEA</code> &nbsp;<code>VS Code</code></td>
+  </tr>
+</table>
+</div>
 
 <br>
 
