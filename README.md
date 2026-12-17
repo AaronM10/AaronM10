@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Aaron Mojica, Software Engineer, Computer Science at the University of Sheffield" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+  <img src="./assets/about-dark.svg" width="100%" alt="aaron@mojica. OS: macOS, Linux. Uptime: programming since 2020. Host: University of Sheffield. Kernel: BSc Computer Science, final year. IDE: IntelliJ IDEA, VS Code. Languages: Python, Java, C#, Ruby, SQL. Frameworks: Spring Boot, Rails, Blazor. DevOps: Docker, Kubernetes, Jenkins, AWS. Testing: RSpec, Capybara, JUnit. Now: dissertation on Adaptive Random Testing, building a URL shortener on Kubernetes, looking for graduate software roles in 2027. Contact: GitHub AaronM10, Sheffield, UK.">
+</picture>
 
 <p align="center">
   <b>Final-year Computer Science student at the University of Sheffield</b><br>
